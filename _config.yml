@@ -1,0 +1,32 @@
+title: letters from the past
+description: blog contains random topics.
+author: ozgurc
+
+# GitHub Pages user site URL (must match your GitHub account username)
+url: "https://ozgur-coban.github.io"
+baseurl: ""
+
+timezone: Europe/Istanbul
+permalink: /:year/:month/:day/:title/
+
+markdown: kramdown
+highlighter: rouge
+
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  math_engine: mathjax
+  footnote_backlink: "&#8617;&#xfe0e;"
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: post
+      math: true
+
+exclude:
+  - PLAN.md
+  - README.md
+  - .gitignore
